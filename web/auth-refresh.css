@@ -1,0 +1,44 @@
+/* Shared candidate and administrator sign-in / registration presentation. */
+body:has(.ez-login-card), body:has(.ez-register-card) {
+    color: #344b47 !important;
+    background: radial-gradient(ellipse at 10% 12%, #e6f3ed 0, transparent 36%), radial-gradient(ellipse at 92% 70%, #fff0e8 0, transparent 32%), #f8faf8 !important;
+    font-family: 'Inter', system-ui, sans-serif !important;
+}
+body:has(.ez-login-card) main, body:has(.ez-register-card) main { padding-block: 40px 56px; }
+.ez-login-card, .ez-register-card {
+    border: 1px solid #e0ebe4 !important; border-radius: 24px !important;
+    background: rgba(255,255,255,.96) !important; box-shadow: 0 24px 64px rgba(31,68,57,.12) !important;
+    overflow: hidden;
+}
+.ez-tabs { background: #f2f7f3 !important; border-bottom: 1px solid #e4ece6 !important; }
+.ez-tab-item { color: #627770 !important; }
+.ez-tab-item.active { color: #0f766e !important; border-bottom-color: #0f766e !important; }
+.ez-card-body { padding: 30px !important; }
+.ez-input-label { color: #405c54 !important; font-weight: 700 !important; }
+.ez-form-control, .ez-login-card input, .ez-register-card input, .ez-register-card select, .ez-register-card textarea {
+    min-height: 48px; border: 1px solid #dce7e1 !important; border-radius: 12px !important;
+    background: #fff !important; color: #263f39 !important; box-shadow: none !important;
+}
+.ez-form-control:focus, .ez-login-card input:focus, .ez-register-card input:focus, .ez-register-card select:focus, .ez-register-card textarea:focus {
+    border-color: #61a89a !important; box-shadow: 0 0 0 .22rem rgba(15,118,110,.12) !important;
+}
+.ez-btn-primary { min-height: 48px; border-radius: 12px !important; background: #0f766e !important; color: #fff !important; font-weight: 750 !important; }
+.ez-btn-primary:hover { background: #115e59 !important; }
+.ez-register-text a, .ez-forgot-link { color: #0f766e !important; font-weight: 700; }
+.social-btn { border: 1px solid #e1e9e4 !important; border-radius: 12px !important; background: #fff !important; }
+.support-card, .support-wa-row { border-color: #e1e9e4 !important; border-radius: 14px !important; }
+.hero-hire-title { color: #203936 !important; font-family: 'Plus Jakarta Sans', sans-serif !important; font-weight: 800 !important; letter-spacing: -.05em !important; }
+.hero-hire-title .highlight { color: #0f766e !important; }
+.hero-hire-subtitle { color: #627770 !important; }
+.graphic-stage { filter: drop-shadow(0 18px 26px rgba(31,68,57,.08)); }
+.float-card-left, .float-card-right-top, .float-badge-apply, .float-badge-stat, .float-badge-cyan {
+    border: 1px solid #e0ebe4 !important; border-radius: 15px !important; box-shadow: 0 10px 24px rgba(31,68,57,.11) !important;
+}
+.ez-kpi-section { background: #183a36 !important; }
+.kpi-navy-card { border: 1px solid rgba(255,255,255,.12) !important; border-radius: 16px !important; background: rgba(255,255,255,.07) !important; }
+@media (max-width: 767.98px) {
+    body:has(.ez-login-card) main, body:has(.ez-register-card) main { padding-block: 24px 36px; }
+    .ez-card-body { padding: 22px !important; }
+    .ez-login-card, .ez-register-card { border-radius: 18px !important; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
